@@ -1,0 +1,26 @@
+{
+  "name": "guia5-tarea-partes",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+"test:watch": "jest --watch",
+"test:coverage": "jest --coverage"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Luis159-ui/guia5-tarea-partes.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Luis159-ui/guia5-tarea-partes/issues"
+  },
+  "homepage": "https://github.com/Luis159-ui/guia5-tarea-partes#readme",
+  "devDependencies": {
+    "jest": "^30.4.2"
+  }
+}
